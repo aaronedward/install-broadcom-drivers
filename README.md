@@ -5,7 +5,7 @@ This script automates the installation of the Broadcom BCM4360 driver on Ubuntu 
 ## Prerequisites
 
 - Ubuntu 26.04 (or compatible Debian-based system)
-- Internet connection for package downloads
+- Internet connection for package downloads (I connect via usb ethernet dongle when WLAN drivers are unavailable in this case)
 
 ## Usage
 
