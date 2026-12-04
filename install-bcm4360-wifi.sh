@@ -4,7 +4,7 @@ set -e
 
 # Ensure script is run as root
 if [ "$EUID" -ne 0 ]; then 
-  echo "Please run as root (sudo ./install_wifi.sh)"
+  echo "Please run as root (sudo ./install-bcm4360-wifi.sh)"
   exit 1
 fi
 
